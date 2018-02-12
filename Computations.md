@@ -26,11 +26,17 @@ class PairwiseComposer[InputL <: Identifiable[InputL], InputR <: Identifiable[In
 ```
 where filter shows which of the pairs will be accepted to be composed into an output. The compose step actually composes the two inputs into the output.
 
-To run a Pairwise Composer, you would call `(input1 || input2) :-*PairwiseComposer*-> output`.
+To run a Pairwise Composer, you would call 
+```
+(input1 || input2) :-*PairwiseComposer*-> output
+```
 
 ### Subsets of Pairwise Composers
 
 The only built in subset of a Pairwise Composer currently is the Cartesian product. It's filter is always true, and it combines the two lists into one list of pairs. E.g., if I had a `List(I(1), I(2))` and a `List(I(3), I(4))`, the output of the Pairwise Composer would be `List(Pair(I(1), I(3)), Pair(I(2), I(3)), Pair(I(1), I(4)), Pair(I(2), I(4)))`.
 
-To run the Cartesian Product, you would call `(input1 || input2) :-*Compute.CartesianProduct[Input1, Input2]*-> output`.
+To run the Cartesian Product, you would call: 
+```
+(input1 || input2) :-*Compute.CartesianProduct[Input1, Input2]*-> output
+```
 
