@@ -68,7 +68,7 @@ The DataMultiMap is an abstraction of a map. However, unlike DataMap, it is expe
 
 An IdDataMap is a DataMap for Identifiables, where their keys are the identities of the Identifiables stored.
 
-# Implementations of Data Stores Currently
+# Current Implementations of Data Stores 
 
 ## InMemory 
 
