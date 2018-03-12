@@ -114,4 +114,8 @@ FileSystemIdDataMap
 
 FileSystemIterator: Iterates through the files in the subdirectory.
 
-*TODO*
+## TupleDataStore
+
+Tuple Data Stores are abstractions of data stores that allow you to pass data along to two data stores simultaneously. This is only in use for instances where a computation splits between two data stores. This allows you to use:
+
+TupleDataMap
