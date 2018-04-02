@@ -1,5 +1,5 @@
 ## Identifiables
-Identifiables are wrappers for data. Identifiables consist of an Identity, and the actual data itself. Identifiables allow you to change their version: Setting a version on an Identifiable sets the Identity of the Identifiable to an Identity with that version. The Identifiable has a map to store additional data as well; You can add an embedded item to the map, which you can then get for later. (Used in Status tracking for IncrTrackerJobQueue and for Provenance in ProvenanceCurator)
+Identifiables are wrappers for data. Identifiables consist of an Identity, and the actual data itself. Identifiables allow you to change their version: Setting a version on an Identifiable sets the Identity of the Identifiable to an Identity with that version. The Identifiable has a map to store additional data as well; You can add an embedded item to the map, which you can then get for later. (Used in Provenance in ProvenanceCurator)
 
 Functions for Identifiables:
 
